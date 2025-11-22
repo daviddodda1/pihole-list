@@ -1,0 +1,63 @@
+# Pi-hole Social Media Blocklist
+# Blocks Facebook, Instagram, and Reddit
+# Last updated: 2025-11-22
+
+# Facebook domains
+facebook.com
+www.facebook.com
+m.facebook.com
+mobile.facebook.com
+fb.com
+www.fb.com
+m.fb.com
+fbcdn.net
+fbsbx.com
+facebook.net
+fbcdn.com
+static.ak.facebook.com
+static.ak.fbcdn.net
+login.facebook.com
+touch.facebook.com
+api.facebook.com
+graph.facebook.com
+connect.facebook.net
+apps.facebook.com
+web.facebook.com
+business.facebook.com
+l.facebook.com
+lm.facebook.com
+edge-chat.facebook.com
+messenger.com
+www.messenger.com
+m.messenger.com
+
+# Instagram domains
+instagram.com
+www.instagram.com
+m.instagram.com
+help.instagram.com
+api.instagram.com
+graph.instagram.com
+cdninstagram.com
+igcdn.com
+i.instagram.com
+
+# Reddit domains
+reddit.com
+www.reddit.com
+old.reddit.com
+new.reddit.com
+np.reddit.com
+m.reddit.com
+i.reddit.com
+v.redd.it
+redd.it
+redditmedia.com
+redditstatic.com
+reddit-uploaded-media.s3-accelerate.amazonaws.com
+reddit-uploaded-video.s3-accelerate.amazonaws.com
+thumbs.redditmedia.com
+oauth.reddit.com
+gateway.reddit.com
+events.reddit.com
+alb.reddit.com
